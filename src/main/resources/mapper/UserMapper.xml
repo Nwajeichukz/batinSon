@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<!--<mapper namespace="mybatis.bating.mapper">-->
+<mapper namespace="mybatis.bating.mapper.UserMapper">
+
+
+    <!-- Insert (DB generates UUID automatically) -->
+    <insert id="save" parameterType="User" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO users(name, email)
+        VALUES (#{name}, #{email})
+    </insert>
+
+<!--    &lt;!&ndash; Find by ID &ndash;&gt;-->
+<!--    <select id="findById" parameterType="string" resultType="User">-->
+<!--        SELECT * FROM users WHERE id = #{id}-->
+<!--    </select>-->
+
+<!--    &lt;!&ndash; Find all &ndash;&gt;-->
+<!--    <select id="findAll" resultType="User">-->
+<!--        SELECT * FROM users-->
+<!--    </select>-->
+
+<!--    &lt;!&ndash; Update &ndash;&gt;-->
+<!--    <update id="update" parameterType="User">-->
+<!--        UPDATE users-->
+<!--        SET name=#{name}, email=#{email}-->
+<!--        WHERE id=#{id}-->
+<!--    </update>-->
+
+<!--    &lt;!&ndash; Delete &ndash;&gt;-->
+<!--    <delete id="delete" parameterType="string">-->
+<!--        DELETE FROM users WHERE id=#{id}-->
+<!--    </delete>-->
+
+</mapper>
